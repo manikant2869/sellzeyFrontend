@@ -1,0 +1,114 @@
+.colorTest {
+  color: red;
+}
+.forgot-password-wrapper {
+  background: "#fff" !important;
+  box-shadow: "0 0 12px 0 rgb(21 17 148 / 6%)" !important;
+  border-radius: 4px !important;
+  border: "1px solid #dbddf1" !important;
+  padding: 24px !important;
+}
+.user-auth-msg {
+  font-size: 12px;
+  color: red !important;
+}
+.navbar-fixed {
+  position: fixed !important;
+  background-color: white !important;
+  z-index: 97;
+}
+.banner-blocks {
+  background-color: #6b66f8;
+}
+.page-header {
+  margin-top: 50px;
+}
+.choose-us-home-card {
+  height: 100%;
+}
+.banner-block-text-wrapper {
+  padding: 160px 140px 140px 140px;
+}
+.text-color-white {
+  color: white;
+}
+.text-color-white:hover {
+  color: white;
+}
+.navbar-auth-dropdown {
+  cursor: pointer;
+}
+.user-auth-form-card {
+  margin-top: 50px;
+}
+.navbar-dashboard-dropdown {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 200px;
+}
+.navbar-dashboard-text-wrapper {
+  list-style-type: none;
+  text-decoration: none;
+}
+.drpdown-menu-show {
+  inset: 16px 130px auto auto;
+}
+.reset-password-card {
+  background: #fff;
+  box-shadow: 0 0 12px 0 rgb(21 17 148 / 6%);
+  border-radius: 4px;
+  border: 1px solid #dbddf1;
+  padding: 24px;
+  margin-top: 30px;
+}
+.remove-items-btn {
+  margin: 10px 0px;
+  border-radius: 8px;
+  background-color: #f26b4f !important;
+  border: #f26b4f;
+}
+
+.add-more-btn {
+  margin-top: 10px;
+  background-color: #e09d8f !important;
+  box-shadow: 0 5px 10px rgba(251, 92, 59, 0.1) !important;
+  border-color: #e8dfdd !important;
+}
+
+.add-more-btn:hover {
+  background-color: #e09d8f;
+  border-color: #e8dfdd;
+}
+.add-user-btn {
+  border-radius: 10px;
+  background-color: #0b5ed7;
+  color: white;
+  width: 100%;
+  padding: 15px;
+}
+
+.add-user-form-submit-btn {
+  margin-top: 30px;
+  width: 50%;
+  padding: 10px;
+}
+.action-icons {
+  margin-right: 10px !important;
+  font-size: 16px !important;
+}
+.delete-btn {
+  color: red !important;
+}
+.edit-btn {
+  color: blue !important;
+}
+.imgPreview {
+  border: 1px solid #ccc;
+  margin: 5px 5px;
+  width: 100px;
+  cursor: pointer;
+}
+.hands-icon {
+  cursor:pointer
+}
